@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    /* background-color: bisque ; */
+}
+html,body{
+    height:100%;
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.heading{
+    height: 250px;
+    /* background-color: black; */
+    display: flex;
+    justify-content: center;
+    /* padding-top: 50px; */
+    color: whitesmoke;
+}
+
+.bg-img{
+    background-image: url(./jeremy-bishop-G9i_plbfDgk-unsplash.jpg);
+    min-height: 100vh;
+    background-size: cover;
+   
+}
+
+
+.heading h1{
+    font-size: 7vw;
+    letter-spacing: 8px;
+    font-family: "Henny Penny", system-ui;
+    font-weight: 700;
+    font-style: normal;
+    margin-top: 50px;
+    /* color: white; */
+   
+    
+}
+
+
+.frame{
+    height: 400px;
+    width: 100%;
+    /* background-color: rgb(193, 141, 62); */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.frame h2{
+    font-size: 4vw;
+    /* padding-top: 20px; */
+    text-transform: capitalize;
+    font-family: "Crafty Girls", cursive;
+    font-weight: 600;
+    font-style: normal;
+    color: whitesmoke;
+   
+}
+
+.questn{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 45px;
+    gap: 30px;
+}
+
+.questn h3{
+    /* padding-top: 45px; */
+    /* margin-right: 100px; */
+    font-size: 2vw;
+    font-family: "Iosevka Charon", monospace;
+    color: aliceblue;
+}
+
+.input-box{
+    /* margin-top: 30px; */
+    height: 2.5vw;
+    width: 35vw;
+    /* margin-right: 50px; */
+    /* margin-left: -70px; */
+    border-color: black;
+    border-radius: 5px;
+    padding-block: 4px black;
+    padding-left: 20px;
+    padding-top: 6px;
+    font-size: 1.5vw;
+    font-family: "Special Elite", system-ui;
+    font-weight: 300;
+    text-decoration: none;
+    outline: none;
+    background-color: transparent;
+    color: whitesmoke;
+    border: 3px solid transparent;
+
+}
+
+.input-box:hover{
+    border: 3px solid rgb(130, 127, 127);
+    border-radius: 8px;
+}
+
+.input-box:focus{
+    outline: none;
+}
+
+.btn{
+    font-size: 1vw;
+    padding: 8px 8px;
+    background-color: transparent;
+    color: whitesmoke;
+    border: 2px solid transparent;
+}
+
+.btn:hover{
+    border: 2px solid rgb(130, 127, 127);
+    border-radius: 8px;
+}
